@@ -13,6 +13,6 @@ on:
 
 jobs:
   test:
-    uses: winstxnhdw/actions/.github/workflows/bun.yml@4bc6679dff95ade0d7b54199996217bb52a826a9 # main
+    uses: winstxnhdw/actions/.github/workflows/bun.yml@6528fbbbd3a5f4f1fe229b1d2288ce7589c63bb9 # main
     with:
       disable-build: true
